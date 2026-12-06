@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:34:57.963517Z",
+  "generated_at": "2026-12-06T15:40:56.475122Z",
   "snapshots": [
     {
       "id": "2026-09-13T115431Z",
@@ -133,8 +133,19 @@
       "file": "historicals/2026/2026-11-29T153457Z.json",
       "team_count": 25,
       "top_team": "Utah",
-      "snapshot_number": 12,
-      "week": 13
+      "week": 13,
+      "snapshot_number": 12
+    },
+    {
+      "id": "2026-12-06T154056Z",
+      "season": 2026,
+      "captured_at": "2026-12-06T15:40:56.400665Z",
+      "date": "2026-12-06",
+      "file": "historicals/2026/2026-12-06T154056Z.json",
+      "team_count": 25,
+      "top_team": "Georgia",
+      "snapshot_number": 13,
+      "week": 14
     }
   ]
 }
